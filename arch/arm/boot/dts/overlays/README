@@ -3316,6 +3316,22 @@ Params: rotation                Mounting rotation of the camera sensor (0 or
                                 but vcm=off will disable.
 
 
+Name:   imx563
+Info:   Sony IMX563 camera module.
+        Uses Unicam 1, which is the standard camera connector on most Pi
+        variants. This overlay only supports Raspberry Pi 5 family devices
+        (bcm2712).
+Load:   dtoverlay=imx563,<param>=<val>
+Params: rotation                Mounting rotation of the camera sensor (0 or
+                                180, default 0)
+        orientation             Sensor orientation (0 = front, 1 = rear,
+                                2 = external, default front)
+        cam0                    Use the CAM/DISP 0 connector instead of
+                                CAM/DISP 1.
+        vcm                     Select lens driver state. Default is enabled,
+                                but vcm=off will disable.
+
+
 Name:   imx662
 Info:   Sony imx662 camera module.
         Uses Unicam 1, which is the standard camera connector on most Pi
